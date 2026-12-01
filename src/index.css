@@ -1,0 +1,25 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@plugin "daisyui/theme" {
+  name: "upm";
+  default: true;
+  prefersdark: false;
+  color-scheme: light;
+
+  --color-primary: #770d0e;         /* Deep Crimson */
+  --color-primary-content: #f8e5a9; /* Butter Cream */
+  --color-secondary: #c1d4e6;       /* Powder Blue */
+  --color-secondary-content: #3b2621; /* Espresso Brown */
+  --color-accent: #f8e5a9;          /* Butter Cream */
+  --color-accent-content: #3b2621;  /* Espresso Brown */
+  --color-neutral: #3b2621;         /* Espresso Brown */
+  --color-neutral-content: #c1d4e6; /* Powder Blue */
+  --color-base-100: #fdf8e7;        /* Soft Cream Background */
+  --color-base-200: #f8e5a9;        /* Butter Cream */
+  --color-base-300: #ecd389;        /* Deeper Butter Cream */
+  --color-base-content: #3b2621;    /* Espresso Brown Text */
+  --color-success: #16a34a;
+  --color-warning: #d97706;
+  --color-error: #991b1b;
+}
