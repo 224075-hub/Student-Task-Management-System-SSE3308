@@ -212,13 +212,13 @@ export default function Dashboard({ user }) {
 
         <main className="max-w-4xl mx-auto p-4 md:p-8 pb-24 lg:pb-8">
           <div className="mb-6">
-            <h1 className="text-2xl md:text-3xl font-bold">
-              Hi, {name} 👋
+            <h1 className="text-2xl md:text-3xl font-bold capitalize">
+              Welcome, {name} 
               {role === "admin" && (
                 <span className="badge badge-primary ml-2">Admin</span>
               )}
             </h1>
-            <p className="text-sm opacity-70">Manage your tasks efficiently</p>
+            <p className="text-sm opacity-70">For an organized life</p>
           </div>
 
           {/* Stats */}
