@@ -102,7 +102,7 @@ export default function Dashboard({ user }) {
       } else {
         setTasks(data);
       }
-      setLoadingTasks(false);
+      setTimeout(() => setLoadingTasks(false), 2000);
     };
 
     load();
@@ -223,6 +223,7 @@ export default function Dashboard({ user }) {
 
           {/* Stats */}
           <div className="grid grid-cols-3 gap-3 mb-6">
+  
             <StatCard
               icon={<ClipboardList className="text-primary" />}
               value={summary?.total ?? total}
