@@ -213,7 +213,7 @@ export default function Dashboard({ user }) {
         <main className="max-w-4xl mx-auto p-4 md:p-8 pb-24 lg:pb-8">
           <div className="mb-6">
             <h1 className="text-2xl md:text-3xl font-bold capitalize">
-              Welcome, {name} 
+              Welcome, {name}
               {role === "admin" && (
                 <span className="badge badge-primary ml-2">Admin</span>
               )}
@@ -269,8 +269,10 @@ export default function Dashboard({ user }) {
           {/* Task list */}
           <h2 className="text-lg font-semibold mb-2">My Tasks</h2>
           {loadingTasks ? (
-            <div className="flex justify-center p-8">
-              <span className="loading loading-spinner text-primary"></span>
+            <div className="bg-base-100 rounded-box shadow-sm p-4 space-y-4">
+              <div className="skeleton h-4 w-full"></div>
+              <div className="skeleton h-4 w-full"></div>
+              <div className="skeleton h-4 w-full"></div>
             </div>
           ) : tasks.length === 0 ? (
             <div className="alert">
